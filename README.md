@@ -1285,6 +1285,7 @@ Happy Coding in C++! 🚀
 | [1096-brace-expansion-ii](https://github.com/avs-shivhare/leetcode/tree/master/1096-brace-expansion-ii) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/avs-shivhare/leetcode/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/avs-shivhare/leetcode/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/avs-shivhare/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1218-lowest-common-ancestor-of-deepest-leaves](https://github.com/avs-shivhare/leetcode/tree/master/1218-lowest-common-ancestor-of-deepest-leaves) |
 | [1254-number-of-closed-islands](https://github.com/avs-shivhare/leetcode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/avs-shivhare/leetcode/tree/master/1267-count-servers-that-communicate) |
@@ -1491,6 +1492,7 @@ Happy Coding in C++! 🚀
 | [1093-recover-a-tree-from-preorder-traversal](https://github.com/avs-shivhare/leetcode/tree/master/1093-recover-a-tree-from-preorder-traversal) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/avs-shivhare/leetcode/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/avs-shivhare/leetcode/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/avs-shivhare/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1218-lowest-common-ancestor-of-deepest-leaves](https://github.com/avs-shivhare/leetcode/tree/master/1218-lowest-common-ancestor-of-deepest-leaves) |
 | [1254-number-of-closed-islands](https://github.com/avs-shivhare/leetcode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/avs-shivhare/leetcode/tree/master/1267-count-servers-that-communicate) |
@@ -1547,6 +1549,7 @@ Happy Coding in C++! 🚀
 |  |
 | ------- |
 | [0820-find-eventual-safe-states](https://github.com/avs-shivhare/leetcode/tree/master/0820-find-eventual-safe-states) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/avs-shivhare/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1558-course-schedule-iv](https://github.com/avs-shivhare/leetcode/tree/master/1558-course-schedule-iv) |
 | [1986-largest-color-value-in-a-directed-graph](https://github.com/avs-shivhare/leetcode/tree/master/1986-largest-color-value-in-a-directed-graph) |
 | [2090-number-of-ways-to-arrive-at-destination](https://github.com/avs-shivhare/leetcode/tree/master/2090-number-of-ways-to-arrive-at-destination) |
@@ -2367,6 +2370,7 @@ Happy Coding in C++! 🚀
 ## Graph Theory
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/avs-shivhare/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/avs-shivhare/leetcode/tree/master/2076-process-restricted-friend-requests) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/avs-shivhare/leetcode/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/avs-shivhare/leetcode/tree/master/2685-count-the-number-of-complete-components) |
@@ -2475,4 +2479,8 @@ Happy Coding in C++! 🚀
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/avs-shivhare/leetcode/tree/master/1201-ugly-number-iii) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/avs-shivhare/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
