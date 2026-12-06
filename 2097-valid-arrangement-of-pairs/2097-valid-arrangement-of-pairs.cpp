@@ -1,38 +1,37 @@
 class Solution {
 public:
-    void dfs(vector<int> &st,int node,map<int,vector<int>> &mpp) {
-        while(!mpp[node].empty()) {
-            auto x = mpp[node].back();
-            mpp[node].pop_back();
-            dfs(st,x,mpp);
-        }
-        st.push_back(node);
-    }
     vector<vector<int>> validArrangement(vector<vector<int>>& pairs) {
-        map<int,vector<int>> mpp;
-        map<int,int> out;
-        for(auto i: pairs) {
-            mpp[i[0]].push_back(i[1]);
-            out[i[0]]++;
-            out[i[1]]--;
+        unordered_map<int,vector<int>> adj;
+        unordered_map<int,int> deg;
+        for(auto &i: pairs) {
+            adj[i[0]].push_back(i[1]);
+            deg[i[0]]++;
+            deg[i[1]]--;
         }
-        int el = out.begin()->first;
-        for(auto i: out) {
-            if(i.second == 1) {
-                el = i.first;
-                //cout<<"done"<<endl;
+        int start = pairs[0][0];
+        for(auto &i: pairs) {
+            if(deg[i[0]] == 1) {
+                start = i[0];
                 break;
             }
         }
-        //cout<<el<<endl;
-        vector<int> st;
-        dfs(st,el,mpp);
-        reverse(st.begin(),st.end());
+        vector<int> st,path;
+        st.push_back(start);
+        while(!st.empty()) {
+            int node = st.back();
+            if(!adj[node].empty()) {
+                st.push_back(adj[node].back());
+                adj[node].pop_back();
+            }
+            else {
+                path.push_back(node);
+                st.pop_back();
+            }
+        }
+        reverse(path.begin(),path.end());
         vector<vector<int>> ans;
-        int n = st.size();
-        ans.push_back({st[0],st[1]});
-        for(int i =2; i<n; i++) {
-            ans.push_back({st[i-1],st[i]});
+        for(int i = 1; i<path.size(); i++) {
+            ans.push_back({path[i-1],path[i]});
         }
         return ans;
     }
