@@ -183,6 +183,7 @@ Happy Coding in C++! 🚀
 | [1979-find-greatest-common-divisor-of-array](https://github.com/avs-shivhare/leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1980-find-unique-binary-string](https://github.com/avs-shivhare/leetcode/tree/master/1980-find-unique-binary-string) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/avs-shivhare/leetcode/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
+| [1992-find-all-groups-of-farmland](https://github.com/avs-shivhare/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [1993-sum-of-all-subset-xor-totals](https://github.com/avs-shivhare/leetcode/tree/master/1993-sum-of-all-subset-xor-totals) |
 | [2023-design-movie-rental-system](https://github.com/avs-shivhare/leetcode/tree/master/2023-design-movie-rental-system) |
 | [2029-stone-game-ix](https://github.com/avs-shivhare/leetcode/tree/master/2029-stone-game-ix) |
@@ -1322,6 +1323,7 @@ Happy Coding in C++! 🚀
 | [1747-lexicographically-smallest-string-after-applying-operations](https://github.com/avs-shivhare/leetcode/tree/master/1747-lexicographically-smallest-string-after-applying-operations) |
 | [1876-map-of-highest-peak](https://github.com/avs-shivhare/leetcode/tree/master/1876-map-of-highest-peak) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/avs-shivhare/leetcode/tree/master/1970-last-day-where-you-can-still-cross) |
+| [1992-find-all-groups-of-farmland](https://github.com/avs-shivhare/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2092-find-all-people-with-secret](https://github.com/avs-shivhare/leetcode/tree/master/2092-find-all-people-with-secret) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/avs-shivhare/leetcode/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2564-most-profitable-path-in-a-tree](https://github.com/avs-shivhare/leetcode/tree/master/2564-most-profitable-path-in-a-tree) |
@@ -1447,6 +1449,7 @@ Happy Coding in C++! 🚀
 | [1914-cyclically-rotating-a-grid](https://github.com/avs-shivhare/leetcode/tree/master/1914-cyclically-rotating-a-grid) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/avs-shivhare/leetcode/tree/master/1970-last-day-where-you-can-still-cross) |
 | [1975-maximum-matrix-sum](https://github.com/avs-shivhare/leetcode/tree/master/1975-maximum-matrix-sum) |
+| [1992-find-all-groups-of-farmland](https://github.com/avs-shivhare/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/avs-shivhare/leetcode/tree/master/2033-minimum-operations-to-make-a-uni-value-grid) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/avs-shivhare/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2145-grid-game](https://github.com/avs-shivhare/leetcode/tree/master/2145-grid-game) |
@@ -1530,6 +1533,7 @@ Happy Coding in C++! 🚀
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/avs-shivhare/leetcode/tree/master/1722-minimize-hamming-distance-after-swap-operations) |
 | [1747-lexicographically-smallest-string-after-applying-operations](https://github.com/avs-shivhare/leetcode/tree/master/1747-lexicographically-smallest-string-after-applying-operations) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/avs-shivhare/leetcode/tree/master/1970-last-day-where-you-can-still-cross) |
+| [1992-find-all-groups-of-farmland](https://github.com/avs-shivhare/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2092-find-all-people-with-secret](https://github.com/avs-shivhare/leetcode/tree/master/2092-find-all-people-with-secret) |
 | [2097-valid-arrangement-of-pairs](https://github.com/avs-shivhare/leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2246-maximum-employees-to-be-invited-to-a-meeting](https://github.com/avs-shivhare/leetcode/tree/master/2246-maximum-employees-to-be-invited-to-a-meeting) |
