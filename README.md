@@ -389,6 +389,7 @@ Happy Coding in C++! 🚀
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/avs-shivhare/leetcode/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3524-find-x-value-of-array-i](https://github.com/avs-shivhare/leetcode/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/avs-shivhare/leetcode/tree/master/3525-find-x-value-of-array-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/avs-shivhare/leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3531-count-covered-buildings](https://github.com/avs-shivhare/leetcode/tree/master/3531-count-covered-buildings) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/avs-shivhare/leetcode/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/avs-shivhare/leetcode/tree/master/3534-path-existence-queries-in-a-graph-ii) |
@@ -594,6 +595,7 @@ Happy Coding in C++! 🚀
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/avs-shivhare/leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/avs-shivhare/leetcode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3524-find-x-value-of-array-i](https://github.com/avs-shivhare/leetcode/tree/master/3524-find-x-value-of-array-i) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/avs-shivhare/leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/avs-shivhare/leetcode/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/avs-shivhare/leetcode/tree/master/3559-number-of-ways-to-assign-edge-weights-ii) |
 | [3573-best-time-to-buy-and-sell-stock-v](https://github.com/avs-shivhare/leetcode/tree/master/3573-best-time-to-buy-and-sell-stock-v) |
@@ -1083,6 +1085,7 @@ Happy Coding in C++! 🚀
 | [3475-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/avs-shivhare/leetcode/tree/master/3475-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/avs-shivhare/leetcode/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/avs-shivhare/leetcode/tree/master/3514-number-of-unique-xor-triplets-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/avs-shivhare/leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/avs-shivhare/leetcode/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/avs-shivhare/leetcode/tree/master/3559-number-of-ways-to-assign-edge-weights-ii) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/avs-shivhare/leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -1610,6 +1613,7 @@ Happy Coding in C++! 🚀
 | [2090-number-of-ways-to-arrive-at-destination](https://github.com/avs-shivhare/leetcode/tree/master/2090-number-of-ways-to-arrive-at-destination) |
 | [2220-find-all-possible-recipes-from-given-supplies](https://github.com/avs-shivhare/leetcode/tree/master/2220-find-all-possible-recipes-from-given-supplies) |
 | [2246-maximum-employees-to-be-invited-to-a-meeting](https://github.com/avs-shivhare/leetcode/tree/master/2246-maximum-employees-to-be-invited-to-a-meeting) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/avs-shivhare/leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3620-network-recovery-pathways](https://github.com/avs-shivhare/leetcode/tree/master/3620-network-recovery-pathways) |
 ## Sorting
 |  |
@@ -2428,6 +2432,7 @@ Happy Coding in C++! 🚀
 |  |
 | ------- |
 | [3233-maximize-the-number-of-partitions-after-operations](https://github.com/avs-shivhare/leetcode/tree/master/3233-maximize-the-number-of-partitions-after-operations) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/avs-shivhare/leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3851-find-sum-of-array-product-of-magical-sequences](https://github.com/avs-shivhare/leetcode/tree/master/3851-find-sum-of-array-product-of-magical-sequences) |
 ## Line Sweep
 |  |
@@ -2450,6 +2455,7 @@ Happy Coding in C++! 🚀
 | [2977-minimum-cost-to-convert-string-ii](https://github.com/avs-shivhare/leetcode/tree/master/2977-minimum-cost-to-convert-string-ii) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/avs-shivhare/leetcode/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3310-remove-methods-from-project](https://github.com/avs-shivhare/leetcode/tree/master/3310-remove-methods-from-project) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/avs-shivhare/leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/avs-shivhare/leetcode/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/avs-shivhare/leetcode/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3600-maximize-spanning-tree-stability-with-upgrades](https://github.com/avs-shivhare/leetcode/tree/master/3600-maximize-spanning-tree-stability-with-upgrades) |
