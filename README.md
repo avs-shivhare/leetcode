@@ -189,6 +189,7 @@ Happy Coding in C++! 🚀
 | [2023-design-movie-rental-system](https://github.com/avs-shivhare/leetcode/tree/master/2023-design-movie-rental-system) |
 | [2029-stone-game-ix](https://github.com/avs-shivhare/leetcode/tree/master/2029-stone-game-ix) |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/avs-shivhare/leetcode/tree/master/2033-minimum-operations-to-make-a-uni-value-grid) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/avs-shivhare/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2054-two-best-non-overlapping-events](https://github.com/avs-shivhare/leetcode/tree/master/2054-two-best-non-overlapping-events) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/avs-shivhare/leetcode/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/avs-shivhare/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -701,6 +702,7 @@ Happy Coding in C++! 🚀
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/avs-shivhare/leetcode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1980-find-unique-binary-string](https://github.com/avs-shivhare/leetcode/tree/master/1980-find-unique-binary-string) |
 | [2021-remove-all-occurrences-of-a-substring](https://github.com/avs-shivhare/leetcode/tree/master/2021-remove-all-occurrences-of-a-substring) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/avs-shivhare/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2059-unique-length-3-palindromic-subsequences](https://github.com/avs-shivhare/leetcode/tree/master/2059-unique-length-3-palindromic-subsequences) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/avs-shivhare/leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2075-decode-the-slanted-ciphertext](https://github.com/avs-shivhare/leetcode/tree/master/2075-decode-the-slanted-ciphertext) |
@@ -931,6 +933,7 @@ Happy Coding in C++! 🚀
 | [1980-find-unique-binary-string](https://github.com/avs-shivhare/leetcode/tree/master/1980-find-unique-binary-string) |
 | [1986-largest-color-value-in-a-directed-graph](https://github.com/avs-shivhare/leetcode/tree/master/1986-largest-color-value-in-a-directed-graph) |
 | [2023-design-movie-rental-system](https://github.com/avs-shivhare/leetcode/tree/master/2023-design-movie-rental-system) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/avs-shivhare/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2059-unique-length-3-palindromic-subsequences](https://github.com/avs-shivhare/leetcode/tree/master/2059-unique-length-3-palindromic-subsequences) |
 | [2107-find-unique-binary-string](https://github.com/avs-shivhare/leetcode/tree/master/2107-find-unique-binary-string) |
 | [2169-simple-bank-system](https://github.com/avs-shivhare/leetcode/tree/master/2169-simple-bank-system) |
@@ -1252,6 +1255,7 @@ Happy Coding in C++! 🚀
 | [1915-check-if-one-string-swap-can-make-strings-equal](https://github.com/avs-shivhare/leetcode/tree/master/1915-check-if-one-string-swap-can-make-strings-equal) |
 | [1986-largest-color-value-in-a-directed-graph](https://github.com/avs-shivhare/leetcode/tree/master/1986-largest-color-value-in-a-directed-graph) |
 | [2029-stone-game-ix](https://github.com/avs-shivhare/leetcode/tree/master/2029-stone-game-ix) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/avs-shivhare/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2140-longest-subsequence-repeated-k-times](https://github.com/avs-shivhare/leetcode/tree/master/2140-longest-subsequence-repeated-k-times) |
 | [2174-next-greater-numerically-balanced-number](https://github.com/avs-shivhare/leetcode/tree/master/2174-next-greater-numerically-balanced-number) |
 | [2237-longest-palindrome-by-concatenating-two-letter-words](https://github.com/avs-shivhare/leetcode/tree/master/2237-longest-palindrome-by-concatenating-two-letter-words) |
